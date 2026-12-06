@@ -43,7 +43,7 @@ public static void main(String[] args)
     double[] A={2,6,8,4,9,2,12,12,6,13};
     // System.out.print(discount()+", ");
     // System.out.print(discount(.98)+", ");
-    System.out.print(discount(91,8,5556.7,9857.9)+);
+    System.out.print(discount(91,8,5556.7,9857.9));
     //System.out.print(discount(A));
 
 }
