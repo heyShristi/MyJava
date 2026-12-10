@@ -1,4 +1,4 @@
-class Grade
+class Student
 {
     public String name;
     public int rollNo;
@@ -30,7 +30,7 @@ class Grade
             return 'F';
     }
 }
-public class Student {
+public class Grade {
     public static void main(String[] args)
     {
         Student S=new Student();

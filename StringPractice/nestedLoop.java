@@ -3,13 +3,13 @@ public class nestedLoop
     public static void main(String[] args) 
     {
       //EXAMPLE
-        // for(int i=1; i <= 9; i++)
-        // {
-        //   for(int j=1; j<=5; j++)
-        //   {
-        //     System.out.print("("+i+","+j+") ");
-        //   }
-        //   System.out.println("");
+        for(int i=1; i <= 9; i++)
+        {
+          for(int j=1; j<=5; j++)
+          {
+            System.out.print("("+i+","+j+") ");
+          }
+          System.out.println("");
         // }
 
       //PATTERN 1
@@ -92,15 +92,13 @@ public class nestedLoop
     for(int k=6; k<=9; k++)
     {
       if ((k-i)<5) 
-      {"\
-      
-      "
         System.out.print("*"+" ");
-      }else{
+      else{
         System.out.print("  ");
       }
     }
     System.out.println("");
   }
 }
+    }
 }

@@ -1,4 +1,6 @@
 class Test {
+    String name;
+    static String clg="Univ";
     static private Test t=null;
     private Test() {}
 
@@ -14,10 +16,13 @@ public class Practice {
     public static void main(String args[]) {
         Test t1=Test.getInstance();
         Test t2=Test.getInstance();
-        Test t3=Test.getInstance();
-        Test t4=Test.getInstance();
-        Test t6=Test.getInstance();
-        Test t5=Test.getInstance();
-        System.out.println(t1==t2);
+        t1.name="Harsh";
+        t1.clg="VRG";
+
+    
+        System.out.println(t1.name);
+        System.out.println(t2.name);
+        System.out.println(t1.clg);
+        System.out.println(t1.clg);
     }
 }

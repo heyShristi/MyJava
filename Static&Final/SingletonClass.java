@@ -19,5 +19,6 @@ public class SingletonClass {
         CoffeeMachiene c=CoffeeMachiene.getInstance();
         CoffeeMachiene c1=CoffeeMachiene.getInstance();
         System.err.println(c==c1);
+        
       }
 }
