@@ -57,21 +57,21 @@ public class ArrayPractice {
 
         // LEFT ROTATING OF ARRAY
 
-        int A[]={5,9,6,10,12,7,3,5,4,2};
+        int A1[]={5,9,6,10,12,7,3,5,4,2};
         
-       for(int x:A)
+       for(int x:A1)
        {
         System.out.print(x+", ");
        }
        System.out.println("");
 
-       int temp=A[0];
+       int temp=A1[0];
        for(int i=1; i<A.length; i++)
        {
-        A[i-1]=A[i];
+        A1[i-1]=A1[i];
        }
         A[A.length - 1]=temp;
-        for(int x:A)
+        for(int x:A1)
        {
         System.out.print(x+", ");
        }
@@ -85,7 +85,7 @@ public class ArrayPractice {
        }
        System.out.println("");
 
-       int temp=A[A.length - 1];
+       int temp1=A[A.length - 1];
     for(int i=0; i<A.length-1; i++)
        {
         A[i]=A[i+1];
