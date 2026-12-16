@@ -1,0 +1,20 @@
+import java.io.*;
+import java.util.*;
+
+public class ResourceDemo {
+    static void devide() throws Exception {
+        try(FileInputStream fi=new FileInputStream("Test.txt");Scanner sc=new Scanner(fi)) {
+            int a=sc.nextInt();
+            int b=sc.nextInt();
+            int c=sc.nextInt();
+            System.out.println(a/c);
+        }
+    }
+    public static void main(String[] args) throws Exception{
+        try{devide();}
+        catch(Exception e){System.out.println(e);}
+        
+        //int x=sc.nextInt();
+        //System.out.println(x);
+    }
+}
